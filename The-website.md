@@ -8,6 +8,9 @@ When you have a google account, you can go to the website's login page. There sh
 
 **It is important to note that even though this website was made by a single amateur, it is safe for you to use this login method**. The actual authentication takes place on google's servers and never even passes through the teleType server. If you want to know more about this interesting technology, check out the Wikipedia page on [OAuth](https://en.wikipedia.org/wiki/OAuth).
 
+### Changing your name
+If you don't like the name associated with your google account, you can change it at any time from the Profile tab. This will immediately show the new version in your friends' lists and in your printer printouts. Uniqueness is not enforced, but try not to make things confusing by having the exact same name as one of your friends.
+
 ## Claim a printer
 Claiming a printer is done from the printers page of the website. When you go there, you will hopefully see at least one printer named in the "unclaimed printers" list (provided that you didn't already claim yours). If you don't, check your printer again. If it didn't print out a message containing its callsign, there is a problem.
 
@@ -28,5 +31,18 @@ Note that in the above scenario, Person2's Friends page should automatically rel
 To send a message, you need to have a friend in your friend list. Follow these steps to send a message to a friend:
 * Press the sideways chevron next to the friend you'd like to message. Some options should appear to the right.
 * Press the "message" button. Its icon is a little envelope.
-* In the modal window that appears, type the message that you would like to send. The message is limited to 512 characters and will be text-only. There are plans to allow more complicated messages in the future up to and including distinct paragraphs and embedded images.
+* In the modal window that appears, type the message that you would like to send. The message is limited to 512 characters. You can also add a single image to the end using the camera button underneath the text area. Only .png and .jpeg formats are currently supported. Less than 5mb. Also note that the image will be reduced to 384 pixels wide so that it fits nicely on the paper.
 * Press the send button, and away it goes. Your friend's printer should now print your message out.
+
+## Work with groups
+In the groups tab, you can create the equivalent of a phone's group message. Use the create button to name a new group. *Note: You can't change a group name later, so type carefully*
+
+Once a group is created, the person who made it will be the only member. To add your friends to a group, click the chevron next to it and then click the button with the plus symbol. This will present you with a list of your friends. Check the boxes next to the people you want to add, and then click the "Add" button.
+
+You can send a message to a group in much the same way as you do to an individual friend. When the message comes out on everyone's printers, it will show the group's name in the "To" field. The message will also come out on your printer.
+
+### Notes about groups
+* If you and someone else share a printer and are both also in the same group, a message to the group will only print once.
+* Don't worry about accidentally trying to add a friend who is already in the list. The system won't add them again.
+* Do be careful not to add someone by accident, as no one has the power to remove other users from a group. A user can only remove themselves
+* To remove yourself from a group, click the chevron next to it and then choose the red button on the right. If you are the last person to leave a group (i.e. The only member), the group will also be permanently deleted.
